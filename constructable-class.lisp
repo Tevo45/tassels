@@ -91,10 +91,12 @@
                        function-name class)))))
 
 (defmethod shared-initialize :after
-    ((class constructable-class) slot-names &key (constructor (list (class-name class))))
+    ((class constructable-class) slot-names &key (constructor (list (class-name class)))
+                                              (lambda-list (default-lambda-list class)))
   (declare (ignore slot-names))
   (with-slots (name) class
-    (setf name (only-elt constructor))
+    (setf name (only-elt constructor)
+          (slot-value class 'lambda-list) lambda-list)
     (when (fboundp name)
       (warn 'overwriting-function-with-constructor :function-name name :class class))
     (compile name (constructor-form class))))
