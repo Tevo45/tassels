@@ -11,7 +11,7 @@
 
 
 (defsection @tassels-manual (:title "***Tassels***")
-  "A set of utilities for the Common Lisp Object System's Metaobject Protocol."
+  ("tassels" asdf:system)
   (@constructable-class section))
 
 #+nil

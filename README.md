@@ -4,14 +4,25 @@
 
 ## Table of Contents
 
-- [1 Constructable Classes][3839]
+- [1 The tassels ASDF System][85f2]
+- [2 Constructable Classes][3839]
 
 ###### \[in package TASSELS/ALL with nicknames TASSELS\]
-A set of utilities for the Common Lisp Object System's Metaobject Protocol.
+<a id="x-28-22tassels-22-20ASDF-2FSYSTEM-3ASYSTEM-29"></a>
+
+## 1 The tassels ASDF System
+
+- Description: A set of utilities for the Common Lisp Object System's Metaobject Protocol.
+- Licence: MIT
+- Author: Estevan Castilho
+- Mailto: [~tevo/public-inbox@lists.sr.ht](mailto:~tevo/public-inbox@lists.sr.ht)
+- Homepage: [https://sr.ht/~tevo/tassels](https://sr.ht/~tevo/tassels)
+- Bug tracker: [https://todo.sr.ht/~tevo/tassels](https://todo.sr.ht/~tevo/tassels)
+- Source control: [GIT](https://git.sr.ht/~tevo/tassels)
 
 <a id="x-28TASSELS-2FCONSTRUCTABLE-CLASS-3A-40CONSTRUCTABLE-CLASS-20MGL-PAX-3ASECTION-29"></a>
 
-## 1 Constructable Classes
+## 2 Constructable Classes
 
 ###### \[in package TASSELS/CONSTRUCTABLE-CLASS\]
 <a id="x-28-22TASSELS-2FCONSTRUCTABLE-CLASS-22-20PACKAGE-29"></a>
@@ -67,6 +78,7 @@ A set of utilities for the Common Lisp Object System's Metaobject Protocol.
   [1466]: http://www.lispworks.com/documentation/HyperSpec/Body/f_init_i.htm "INITIALIZE-INSTANCE (MGL-PAX:CLHS GENERIC-FUNCTION)"
   [3839]: #x-28TASSELS-2FCONSTRUCTABLE-CLASS-3A-40CONSTRUCTABLE-CLASS-20MGL-PAX-3ASECTION-29 "Constructable Classes"
   [4336]: http://www.lispworks.com/documentation/HyperSpec/Body/03_da.htm '"3.4.1" (MGL-PAX:CLHS MGL-PAX:SECTION)'
+  [85f2]: #x-28-22tassels-22-20ASDF-2FSYSTEM-3ASYSTEM-29 '"tassels" ASDF/SYSTEM:SYSTEM'
   [c77f]: http://www.lispworks.com/documentation/HyperSpec/Body/t_std_cl.htm "STANDARD-CLASS (MGL-PAX:CLHS CLASS)"
   [dddd]: http://www.lispworks.com/documentation/HyperSpec/Body/f_mk_ins.htm "MAKE-INSTANCE (MGL-PAX:CLHS GENERIC-FUNCTION)"
   [eea4]: http://www.lispworks.com/documentation/HyperSpec/Body/f_fdefin.htm "FDEFINITION (MGL-PAX:CLHS FUNCTION)"
