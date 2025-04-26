@@ -106,11 +106,12 @@
              ,body))))))
 
 (defmethod default-lambda-list ((class constructable-class))
-  (loop for slot in (class-direct-slots class)
-        for initarg = (car (slot-definition-initargs slot))
-        and name = (slot-definition-name slot)
-        when initarg
-          collect `((,initarg ,name))))
+  `(&key
+    ,@(loop for slot in (class-direct-slots class)
+            for initarg = (car (slot-definition-initargs slot))
+            and name = (slot-definition-name slot)
+            when initarg
+              collect `((,initarg ,name)))))
 
 (defmethod ensure-constructor ((class constructable-class) constructor lambda-list)
   (with-slots (name function) class
