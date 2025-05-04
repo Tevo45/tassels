@@ -107,7 +107,7 @@
 
 (defmethod default-lambda-list ((class constructable-class))
   `(&key
-    ,@(loop for slot in (class-direct-slots class)
+    ,@(loop for slot in (class-slots class)
             for initarg = (car (slot-definition-initargs slot))
             and name = (slot-definition-name slot)
             when initarg
