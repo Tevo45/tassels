@@ -103,6 +103,7 @@
                               collect `(setf (slot-value ,instance ',variable) ,variable))
                     (initialize-instance ,instance))))
           `(lambda ,lambda-list
+             (declare (ignorable ,@gensyms))
              ,body))))))
 
 (defmethod default-lambda-list ((class constructable-class))
