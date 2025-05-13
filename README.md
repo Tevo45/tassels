@@ -5,7 +5,7 @@
 ## Table of Contents
 
 - [1 Constructable Classes][3839]
-- [2 Miscellaneous utilities][2cb7]
+- [2 Miscellaneous Utilities][2cb7]
 
 ###### \[in package TASSELS/ALL with nicknames TASSELS\]
 <a id="x-28-22tassels-22-20ASDF-2FSYSTEM-3ASYSTEM-29"></a>
@@ -76,7 +76,7 @@
 
 <a id="x-28TASSELS-2FUTILITIES-3A-40UTILITIES-20MGL-PAX-3ASECTION-29"></a>
 
-## 2 Miscellaneous utilities
+## 2 Miscellaneous Utilities
 
 ###### \[in package TASSELS/UTILITIES\]
 <a id="x-28-22TASSELS-2FUTILITIES-22-20PACKAGE-29"></a>
@@ -93,7 +93,7 @@
 
   [0413]: #x-28TASSELS-2FCONSTRUCTABLE-CLASS-3ACONSTRUCTABLE-CLASS-20CLASS-29 "TASSELS/CONSTRUCTABLE-CLASS:CONSTRUCTABLE-CLASS CLASS"
   [1466]: http://www.lispworks.com/documentation/HyperSpec/Body/f_init_i.htm "INITIALIZE-INSTANCE (MGL-PAX:CLHS GENERIC-FUNCTION)"
-  [2cb7]: #x-28TASSELS-2FUTILITIES-3A-40UTILITIES-20MGL-PAX-3ASECTION-29 "Miscellaneous utilities"
+  [2cb7]: #x-28TASSELS-2FUTILITIES-3A-40UTILITIES-20MGL-PAX-3ASECTION-29 "Miscellaneous Utilities"
   [3839]: #x-28TASSELS-2FCONSTRUCTABLE-CLASS-3A-40CONSTRUCTABLE-CLASS-20MGL-PAX-3ASECTION-29 "Constructable Classes"
   [4336]: http://www.lispworks.com/documentation/HyperSpec/Body/03_da.htm '"3.4.1" (MGL-PAX:CLHS MGL-PAX:SECTION)'
   [c77f]: http://www.lispworks.com/documentation/HyperSpec/Body/t_std_cl.htm "STANDARD-CLASS (MGL-PAX:CLHS CLASS)"
