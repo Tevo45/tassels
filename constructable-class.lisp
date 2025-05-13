@@ -106,6 +106,7 @@
              ,body))))))
 
 (defmethod default-lambda-list ((class constructable-class))
+  (ensure-finalized class)
   `(&key
     ,@(loop for slot in (class-slots class)
             for initarg = (car (slot-definition-initargs slot))
