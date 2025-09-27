@@ -91,6 +91,18 @@
 
     Create a new object with the same slot values as `OBJECT`, then reinitialize it with `INITARGS`.
 
+<a id="x-28TASSELS-2FUTILITIES-3ALAMBDA-LIST-VARIABLES-20FUNCTION-29"></a>
+
+- [function] **LAMBDA-LIST-VARIABLES** *LAMBDA-LIST*
+
+    Return every variable declared within `LAMBDA-LIST`.
+
+<a id="x-28TASSELS-2FUTILITIES-3ADESTRUCTURED-LAMBDA-LIST-VARIABLES-20FUNCTION-29"></a>
+
+- [function] **DESTRUCTURED-LAMBDA-LIST-VARIABLES** *&OPTIONAL REQUIRED OPTIONAL REST KEYWORD ALLOW-OTHER-KEYS? AUX HAS-KEY?*
+
+    Given every composing clause of a lambda-list, return all variables declared therein.
+
   [0413]: #x-28TASSELS-2FCONSTRUCTABLE-CLASS-3ACONSTRUCTABLE-CLASS-20CLASS-29 "TASSELS/CONSTRUCTABLE-CLASS:CONSTRUCTABLE-CLASS CLASS"
   [1466]: http://www.lispworks.com/documentation/HyperSpec/Body/f_init_i.htm "INITIALIZE-INSTANCE (MGL-PAX:CLHS GENERIC-FUNCTION)"
   [2cb7]: #x-28TASSELS-2FUTILITIES-3A-40UTILITIES-20MGL-PAX-3ASECTION-29 "Miscellaneous Utilities"

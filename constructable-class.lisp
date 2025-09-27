@@ -5,6 +5,7 @@
            #:@constructable-class)
   (:use :c2cl :alexandria :serapeum)
   (:import-from :mgl-pax #:defsection #:reader)
+  (:import-from :tassels/utilities #:destructured-lambda-list-variables)
   (:documentation "Classes with automatically-generated constructor functions."))
 
 (in-package :tassels/constructable-class)
@@ -30,7 +31,7 @@
   (mapcar (lambda (s) (slot-value o s)) '(a b c d d-p)))
 => (:HI 42 :DEFAULT T NIL)
 ```"
-  
+
   (constructable-class class)
   (constructor-name (reader constructable-class))
   (constructor-lambda-list (reader constructable-class))
@@ -46,17 +47,6 @@
   (:documentation "A metaclass for classes with automatically-defined constructor functions. The name of the constructor to be defined is specified as the single item of :CONSTRUCTOR, and defaults to the class name, with the lambda-list being specified by the contents of :LAMBDA-LIST. Bindings within the lambda-list whose names correspond to existing slots are used to initialize the respective slots; &OPTIONAL and &KEY bindings whose default value is either missing or the symbol NIL use the corresponding slot's :INITFORM as it's default value, if applicable. The default lambda-list is a &KEY list whose keys are the last of the specified :INITARGs for each of the slots of the class, with slots without :INITARGs being left out. It is worthwhile mentioning that the defined constructor bypasses both MAKE-INSTANCE and the :INITARG initialization mechanism, so care must be taken not to assume, for instance, that keyword arguments received by the constructor function will be available as keyword arguments to INITIALIZE-INSTANCE (although the corresponding slots should have already been initialized). During class redefinition, the old constructor name's FDEFINITION is scrubbed whenever the current name differs from the old."))
 
 (defmethod validate-superclass ((c1 constructable-class) (c2 standard-class)) t)
-
-(defun destructured-lambda-list-variables
-    (&optional required optional rest keyword allow-other-keys? aux has-key?)
-  (declare (ignore allow-other-keys? has-key?))
-  (append required (loop for (var def) in optional collect var) (unsplice rest)
-          (loop for ((key var) def suppliedp) in keyword collect var when suppliedp collect it)
-          (loop for (var def) in aux collect var)))
-
-(defun lambda-list-variables (lambda-list)
-  (multiple-value-call #'destructured-lambda-list-variables
-    (parse-ordinary-lambda-list lambda-list)))
 
 (defmethod constructor-form ((class constructable-class) &key)
   (with-slots (lambda-list) class
